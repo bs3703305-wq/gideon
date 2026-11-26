@@ -1,0 +1,11 @@
+{
+  "name": "Gideon tec",
+  "description": "Gideon Time Vault AI assistant with bilingual English and Sinhala voice & text, Gemini intelligence, Lyria music studio, cross-device mesh control, and Google Workspace integration.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
